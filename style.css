@@ -114,8 +114,12 @@ ul li span:hover{
 @media (max-width: 480px) {
 
     .caixa-maior{
-        margin: 40px auto 20px;
-        padding: 25px 20px 40px;
+        width: 100%;
+        max-width: 100%;
+        min-height: 95vh;
+        margin: 10px auto;
+        padding: 20px 15px 30px;
+        border-radius: 8px;
     }
 
     .row{
@@ -149,3 +153,4 @@ ul li span:hover{
         left: 10px;
     }
 }
+
