@@ -54,7 +54,13 @@ JavaScript (Vanilla JS) – Lógica e interatividade
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/919f66f9-9960-4eb1-965e-73773586e79c" />
 
+## ▶️ Como Executar o Projeto
 
+1. Clone este repositório: **git clone: https://github.com/CristinyON/Lista-de-Tarefas.git**
+
+3. Abra o arquivo index.html no navegador
+
+4. Comece a adicionar suas tarefas 📝
 
 
 ## 📚 Aprendizados
